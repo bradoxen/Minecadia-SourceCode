@@ -1,0 +1,5 @@
+name: InfusedLootBags
+version: 1.0
+author: polororr
+depend: [InfusedCommons, InfusedLootManager]
+main: org.infusedpvp.lootbags.LootBagPlugin

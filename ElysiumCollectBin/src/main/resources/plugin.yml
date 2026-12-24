@@ -1,0 +1,5 @@
+name: InfusedCollectBin
+version: 1.0
+author: poloroor
+main: org.infusedpvp.bins.BinPlugin
+depend:  [InfusedCommons, InfusedLootManager]

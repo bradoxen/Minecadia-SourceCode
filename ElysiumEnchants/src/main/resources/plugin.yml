@@ -1,0 +1,6 @@
+name: InfusedEnchants
+version: 1.0-SNAPSHOT
+main: org.infusedpvp.enchants.Enchants
+description: The enchantment system for InfusedPvP Factions
+author: turqee
+depend: [InfusedCommons, InfusedFeatures, EnchantmentAPI, ProtocolLib]

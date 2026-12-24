@@ -1,0 +1,8 @@
+name: InfusedFeatures
+version: 1.0-SNAPSHOT
+main: org.infusedpvp.features.FeaturesPlugin
+author: LolPolar
+depend:
+  - InfusedCommons
+  - InfusedLootManager
+  - WorldGuard

@@ -1,0 +1,7 @@
+name: HyperMinigames
+version: 1.0.0-DEV
+main: com.Hyper.minigames.Minigames
+description: The minigame plugin for HyperLore Factions
+authors: [ Polar, Polar, Polar ]
+depend: [ HyperCommons, HyperEnchants, HyperModules ]
+softdepend: [ CombatLogX ]

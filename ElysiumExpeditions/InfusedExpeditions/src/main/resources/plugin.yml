@@ -1,0 +1,6 @@
+name: InfusedExpeditions
+version: 1.0
+author: polerwf xp131
+description: Expedition Plugin
+main: org.infusedpvp.expeditions.ExpeditionPlugin
+depend: [InfusedModules, InfusedArmorSets]

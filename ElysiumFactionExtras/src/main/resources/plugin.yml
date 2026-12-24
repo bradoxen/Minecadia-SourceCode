@@ -1,0 +1,5 @@
+name: InfusedFactionExtras
+main: org.infusedpvp.factionextras.FactionExtras
+version: 1.0
+author: poosleoe
+depend: [InfusedCommons, InfusedFeatures, SilkSpawners]

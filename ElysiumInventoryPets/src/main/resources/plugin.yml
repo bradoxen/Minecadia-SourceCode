@@ -1,0 +1,5 @@
+name: InfusedInventoryPets
+version: 1.0
+author: Polar
+main: org.infusedpvp.inventorypets.PetsPlugin
+depend: [InfusedCommons, InfusedFeatures]

@@ -1,0 +1,21 @@
+roll-ticket:
+  normal:
+    name: "&8» &d&lElysium &5Ticket &f(/roll) &8«"
+    lore:
+      - "&7Place this ticket into the &f/roll"
+      - "&7to spin this ticket in the &5Elysium Roll&7."
+      - ""
+      - "&7Unlock this ticket at &fstore.elysiumnetwork.xyz&7!"
+  heroic:
+    name: "&8» &d&lElysium &d&l&k:&5&l&nHEROIC&d&l&k:&5 Ticket &f(/roll) &8«"
+    lore:
+      - "&7Place this ticket into the &f/roll"
+      - "&7to spin this ticket in the &5Elysium Roll&7."
+      - ""
+      - "&7Unlock this ticket at &fstore.elysiumnetwork.xyz&7!"
+announcement:
+  - ''
+  - '%type%&r&5&lElysium Roll Casino'
+  - '&d%player%&7 has won these rewards with &f%tickets% &7tickets.'
+  - '%rewards%' # this will insert all rewards between.
+  - ''

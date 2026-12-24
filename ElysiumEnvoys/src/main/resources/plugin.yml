@@ -1,0 +1,6 @@
+name: HyperEnvoys
+version: 1.0.0-DEV
+main: org.Hyper.envoys.EnvoyPlugin
+description: The envoys plugin for HyperLore
+authors: [ExpensiveHabits]
+depend: [HyperCommons , HyperFeatures , HyperLootManager]

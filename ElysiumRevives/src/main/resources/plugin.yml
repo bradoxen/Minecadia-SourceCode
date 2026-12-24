@@ -1,0 +1,5 @@
+name: InfusedRevives
+version: 1.0-SNAPSHOT
+author: boss
+main: org.infusedpvp.revives.RevivePlugin
+depend: [InfusedCommons, InfusedLootManager]

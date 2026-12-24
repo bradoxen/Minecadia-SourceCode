@@ -1,0 +1,29 @@
+factions: true
+aliases:
+  'desert': warp desert
+  'plains': warp plains
+highest-count: 0
+
+announcer:
+  delay: 180 #seconds
+  messages:
+    1:
+      - ""
+      - ""
+    2:
+      - ""
+      - ""
+
+scoreboard-tick: 200
+dmg-cap: 25
+
+grace:
+  toggled: false
+
+mongo:
+  enabled: false
+  host: "127.0.0.1"
+  port: 27017
+  username: "yourUser"
+  password: "yourPass"
+  authDb: "admin"

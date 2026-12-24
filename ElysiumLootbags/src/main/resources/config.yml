@@ -1,0 +1,12 @@
+bonus-lore:
+  - ' '
+  - '&7&nRight-Click&r &7(in your hand) to receive'
+  - '&7all these items below that are in this bundle.'
+  - ' '
+monthly-bonus-lore:
+  - '&f" &oThis treasure crate contains a wealth of valuable items, '
+  - '&7&owaiting to be discovered. It is said that those who are brave enough'
+  - '&7&oto unlock its secrets will be rewarded with untold riches. &f"'
+  - ' '
+lootbag-announce:
+  - "&a&l(&f&l!&a&l) &f&l%player% &ahas just opened the %lootbag%&a and has received"

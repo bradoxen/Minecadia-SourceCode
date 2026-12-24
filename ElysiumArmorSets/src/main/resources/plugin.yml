@@ -1,0 +1,6 @@
+name: InfusedArmorSets
+version: 1.0
+main: org.infusedpvp.armorsets.ArmorSetPlugin
+authors: [Polar]
+description: ArmorSets
+depend: [InfusedCommons, InfusedFeatures]

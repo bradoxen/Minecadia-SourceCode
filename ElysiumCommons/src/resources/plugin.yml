@@ -1,0 +1,4 @@
+name: InfusedCommons
+version: 1.0-SNAPSHOT
+main: org.infusedpvp.commons.CommonsPlugin
+author: Boss

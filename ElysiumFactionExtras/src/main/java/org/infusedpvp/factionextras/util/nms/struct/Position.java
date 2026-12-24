@@ -1,0 +1,74 @@
+package org.infusedpvp.factionextras.util.nms.struct;
+
+import org.bukkit.Location;
+import org.bukkit.World;
+import org.bukkit.block.Block;
+
+public class Position {
+    private final int x;
+
+    private final int y;
+
+    private final int z;
+
+    public Position(int x, int y, int z) {
+        this.x = x;
+        this.y = y;
+        this.z = z;
+    }
+
+    public Position(Location location) {
+        this.x = location.getBlockX();
+        this.y = location.getBlockY();
+        this.z = location.getBlockZ();
+    }
+
+    public Position(Block block) {
+        this.x = block.getX();
+        this.y = block.getY();
+        this.z = block.getZ();
+    }
+
+    public Position(double x, double y, double z) {
+        this.x = (int) Math.floor(x);
+        this.y = (int) Math.floor(y);
+        this.z = (int) Math.floor(z);
+    }
+
+    public boolean equals(Object o) {
+        if (o == this)
+            return true;
+        if (!(o instanceof Position))
+            return false;
+        Position other = (Position) o;
+        return other.canEqual(this) && (getX() == other.getX() && (getY() == other.getY() && (getZ() == other.getZ())));
+    }
+
+    protected boolean canEqual(Object other) {
+        return other instanceof Position;
+    }
+
+    public int getX() {
+        return this.x;
+    }
+
+    public int getY() {
+        return this.y;
+    }
+
+    public int getZ() {
+        return this.z;
+    }
+
+    public Position shift(int x, int y, int z) {
+        return new Position(this.x + x, this.y + y, this.z + z);
+    }
+
+    public Position shift(Direction direction) {
+        return new Position(this.x + direction.getXShift(), this.y + direction.getYShift(), this.z + direction.getZShift());
+    }
+
+    public Location toLocation(World world) {
+        return new Location(world, this.x, this.y, this.z);
+    }
+}

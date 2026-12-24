@@ -1,0 +1,5 @@
+name: InfusedKits
+version: 1.0
+author: lololpolar
+main: org.infusedpvp.kits.KitsPlugin
+depend: [Essentials, InfusedFeatures, InfusedCommons, InfusedModules, InfusedLootManager]

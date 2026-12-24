@@ -1,0 +1,5 @@
+name: ElysiumRolls
+version: 1.0
+author: boss
+main: org.infusedpvp.rolls.RollPlugin
+depend: [InfusedCommons, InfusedLootManager]

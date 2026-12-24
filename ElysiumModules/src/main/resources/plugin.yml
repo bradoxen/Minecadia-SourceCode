@@ -1,0 +1,8 @@
+name: InfusedModules
+version: 1.0
+author: boss
+description: Elysium's Module Addons
+depend: [InfusedCommons]
+softdepend:  [WorldGuard, WorldBorder, Vault, Factions, LiteBans]
+loadbefore: [InfusedFeatures]
+main: org.infusedpvp.modules.ModulesPlugin
